@@ -1,0 +1,80 @@
+10:44:30.048 [main] INFO  testCases.TC_LoginTest - -------Starting TC_LoginTest ---
+10:44:30.555 [main] INFO  testCases.TC_LoginTest - Clicked on My Account Link
+10:44:31.591 [main] INFO  testCases.TC_LoginTest - Clicked on Login Link
+10:44:34.132 [main] INFO  testCases.TC_LoginTest - Entered email address from config file...
+10:44:36.708 [main] INFO  testCases.TC_LoginTest - Entered Password from config file...
+10:44:42.195 [main] INFO  testCases.TC_LoginTest - Clicked on Login Button...
+10:44:42.342 [main] INFO  testCases.TC_LoginTest - Login Successfull and Landed on My Account Page...
+10:44:43.834 [main] INFO  testCases.TC_LoginTest - Clicked on Logout Button...
+10:44:43.835 [main] INFO  testCases.TC_LoginTest - --- Endding TC_LoginTest ---
+14:39:17.061 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\master.xml
+
+14:40:47.816 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\master.xml
+
+14:41:16.045 [main] INFO  testCases.TC_LoginTest - -------Starting TC_LoginTest ---
+14:41:17.316 [main] INFO  testCases.TC_LoginTest - Clicked on My Account Link
+14:41:19.903 [main] INFO  testCases.TC_LoginTest - Clicked on Login Link
+14:41:22.639 [main] INFO  testCases.TC_LoginTest - Entered email address from config file...
+14:41:24.959 [main] INFO  testCases.TC_LoginTest - Entered Password from config file...
+14:41:30.325 [main] INFO  testCases.TC_LoginTest - Clicked on Login Button...
+14:41:30.474 [main] INFO  testCases.TC_LoginTest - Login Successfull and Landed on My Account Page...
+14:41:31.896 [main] INFO  testCases.TC_LoginTest - Clicked on Logout Button...
+14:41:31.897 [main] INFO  testCases.TC_LoginTest - --- Endding TC_LoginTest ---
+14:43:10.321 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\master.xml
+
+14:43:20.972 [main] INFO  testCases.TC_LoginTest - -------Starting TC_LoginTest ---
+14:43:22.339 [main] INFO  testCases.TC_LoginTest - Clicked on My Account Link
+14:43:23.774 [main] INFO  testCases.TC_LoginTest - Clicked on Login Link
+14:43:26.359 [main] INFO  testCases.TC_LoginTest - Entered email address from config file...
+14:43:28.772 [main] INFO  testCases.TC_LoginTest - Entered Password from config file...
+14:43:34.148 [main] INFO  testCases.TC_LoginTest - Clicked on Login Button...
+14:43:34.409 [main] INFO  testCases.TC_LoginTest - Login Successfull and Landed on My Account Page...
+14:43:36.553 [main] INFO  testCases.TC_LoginTest - Clicked on Logout Button...
+14:43:36.553 [main] INFO  testCases.TC_LoginTest - --- Endding TC_LoginTest ---
+22:21:54.719 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\mygrid_docker.xml
+
+22:25:32.041 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\mygrid_docker.xml
+
+22:30:05.407 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\mygrid_docker.xml
+
+22:38:26.840 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\mygrid_docker.xml
+
+22:54:44.948 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\mygrid_docker.xml
+
+23:00:44.570 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\mygrid_docker.xml
+
+23:20:39.441 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\mygrid_docker.xml
+
+23:21:03.305 [main] INFO  testCases.TC_LoginTest - -------Starting TC_LoginTest ---
+23:29:36.464 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\mygrid_docker.xml
+
+23:36:56.244 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\mygrid_docker.xml
+
+23:37:15.590 [main] INFO  testCases.TC_LoginTest - -------Starting TC_LoginTest ---
+23:37:16.524 [main] INFO  testCases.TC_LoginTest - Clicked on My Account Link
+23:37:19.471 [main] INFO  testCases.TC_LoginTest - Clicked on Login Link
+23:37:21.806 [main] INFO  testCases.TC_LoginTest - Entered email address from config file...
+23:37:23.875 [main] INFO  testCases.TC_LoginTest - Entered Password from config file...
+23:37:29.088 [main] INFO  testCases.TC_LoginTest - Clicked on Login Button...
+23:37:29.199 [main] INFO  testCases.TC_LoginTest - Login Successfull and Landed on My Account Page...
+23:38:27.599 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\mygrid_docker.xml
+
+23:38:45.421 [main] INFO  testCases.TC_LoginTest - -------Starting TC_LoginTest ---
+23:38:46.292 [main] INFO  testCases.TC_LoginTest - Clicked on My Account Link
+23:38:47.588 [main] INFO  testCases.TC_LoginTest - Clicked on Login Link
+23:38:49.813 [main] INFO  testCases.TC_LoginTest - Entered email address from config file...
+23:38:51.912 [main] INFO  testCases.TC_LoginTest - Entered Password from config file...
+23:38:57.121 [main] INFO  testCases.TC_LoginTest - Clicked on Login Button...

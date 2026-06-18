@@ -1,0 +1,58 @@
+10:56:26.283 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:56:26.290 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:56:26.292 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:56:26.292 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:56:26.296 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:56:26.296 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:56:26.296 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:56:26.297 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:56:26.302 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:56:26.302 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:56:26.302 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:56:26.303 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:56:26.305 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:56:26.305 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:56:26.308 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:56:26.308 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:56:26.308 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:56:26.309 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:56:26.324 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Shubham\AppData\Local\Temp\testng-eclipse-1303785713\testng-customsuite.xml
+
+10:56:26.355 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 6 ms.
+10:56:26.850 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@47605f2f: 194 ms
+10:56:26.902 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@5b057c8c: 52 ms
+10:56:26.985 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@7a527389: 82 ms
+10:56:27.046 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@30990c1b: 59 ms
+10:56:27.082 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@62fe6067: 35 ms
+10:56:27.083 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@4f071df8: 0 ms
+11:19:07.190 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\testng.xml
+
+11:23:16.908 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\testng.xml
+
+11:26:15.940 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\testng.xml
+
+11:42:07.680 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\OpenCart_V21\OpenCart_V21\mygrid_docker.xml
+
+11:42:21.981 [main] INFO  testCases.TC_LoginTest - -------Starting TC_LoginTest ---
+11:42:25.129 [main] INFO  testCases.TC_LoginTest - Clicked on My Account Link
+11:43:55.498 [main] INFO  testCases.TC_LoginTest - -------Starting TC_LoginTest ---
+09:05:50.722 [main] INFO  testCases.TC_LoginTest - -------Starting TC_LoginTest ---
+09:05:52.036 [main] INFO  testCases.TC_LoginTest - Clicked on My Account Link
+09:05:54.704 [main] INFO  testCases.TC_LoginTest - Clicked on Login Link
+09:05:57.231 [main] INFO  testCases.TC_LoginTest - Entered email address from config file...
+09:05:59.632 [main] INFO  testCases.TC_LoginTest - Entered Password from config file...
+09:06:05.122 [main] INFO  testCases.TC_LoginTest - Clicked on Login Button...
+09:06:05.260 [main] INFO  testCases.TC_LoginTest - Login Successfull and Landed on My Account Page...
+09:06:06.901 [main] INFO  testCases.TC_LoginTest - Clicked on Logout Button...
+09:06:06.901 [main] INFO  testCases.TC_LoginTest - --- Endding TC_LoginTest ---
+09:58:53.824 [main] INFO  testCases.TC_LoginTest - -------Starting TC_LoginTest ---
+09:58:54.135 [main] INFO  testCases.TC_LoginTest - Clicked on My Account Link
+09:58:54.733 [main] INFO  testCases.TC_LoginTest - Clicked on Login Link
+09:58:57.004 [main] INFO  testCases.TC_LoginTest - Entered email address from config file...
+09:58:59.225 [main] INFO  testCases.TC_LoginTest - Entered Password from config file...
+09:59:04.384 [main] INFO  testCases.TC_LoginTest - Clicked on Login Button...
